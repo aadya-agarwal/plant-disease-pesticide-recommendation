@@ -4,7 +4,11 @@ From one leaf photo, the system names the disease, outlines the diseased area, e
 
 > **Status: research paper in preparation.** This repository is a project summary. The source code, notebooks and trained weights are private until the paper is published, so no files are missing. A live demo is available on request.
 
-<!-- DEMO VIDEO: edit this file on GitHub and drag demo_video.mp4 here. Then delete this line. -->
+
+
+https://github.com/user-attachments/assets/bb70d67b-4669-48cf-a8f2-89d1cd65f7d8
+
+
 
 ## The problem
 
